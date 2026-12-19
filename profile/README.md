@@ -6,7 +6,7 @@ We build practical AI software for transcription, computer vision, and machine l
 
 ### What We Do
 
-- **[Open Transcribe](https://github.com/davidamacey/OpenTranscribe)** — Open source transcription platform with speaker diarization, 50+ languages, and batch processing. Self-host or use our managed service.
+- **[OpenTranscribe](https://github.com/attevon-llc/OpenTranscribe)** — Open source, self-hosted transcription and media analysis: Whisper and Parakeet transcription in about 99 languages on a GPU engine, speaker detection and voiceprints, semantic search, and AI summaries and chat with the LLM of your choice. Self-host or use our managed service.
 - **Computer Vision** — Production-proven image classification and sorting software, processing thousands of photos daily. Custom models trained on your data.
 - **Data Science Consulting** — Operations research, predictive analytics, and ML solutions with deep expertise in defense, aviation, and enterprise domains.
 - **Interactive Entertainment** — Exploring AI-powered mobile motorsports gaming with real-world data and procedural 3D generation.
